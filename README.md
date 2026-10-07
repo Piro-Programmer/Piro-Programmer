@@ -82,6 +82,49 @@
 
 ---
 
+<!-- ===== AI INTERVIEW PREP PLATFORM ===== -->
+### 🤖 Featured AI Project — Interview Lab
+
+> **An AI-powered interview preparation platform** that helps candidates prepare for specific job roles using their job description, resume, and personal background.
+
+🔗 **[View Repository](https://github.com/Piro-Programmer/AI_POWERED_INTERVIEW_PLATFORM)**  
+🚀 **[Try the Live Demo](https://ai-powered-interview-platform-hywork.vercel.app/)**
+
+Interview Lab transforms a job description into a structured, role-specific interview preparation report instead of generic interview advice.
+
+**Built with:** React · Vite · Node.js · Express.js · MongoDB · Groq API · Gemini fallback · JWT · Zod · Vercel · Render
+
+#### What it does
+
+- Analyzes a job description against the candidate's profile and optional resume
+- Generates an AI-powered match score
+- Produces technical and behavioral interview questions
+- Explains the intent behind each interview question
+- Provides suggested answers and answer guidance
+- Identifies skill gaps with severity levels
+- Creates a personalized five-day preparation plan
+- Highlights skill gaps directly inside the job description
+- Provides a practice mode with typing or browser speech-to-text answers
+- Scores practice answers from 0–10 across structure, specificity, relevance, and clarity
+- Supports STAR-focused evaluation for behavioral questions
+- Saves reports, preparation progress, and practice attempts to MongoDB
+- Includes report history with search, sorting, filtering, and progress tracking
+
+#### Engineering highlights
+
+- Full-stack MERN application with a React and Vite frontend
+- Express REST API with protected routes and HTTP-only JWT cookies
+- Optional PDF resume upload and text extraction
+- Structured AI responses validated with Zod schemas
+- Automatic AI response retry handling
+- Atomic per-user daily AI quotas in MongoDB
+- Rate limiting, input validation, security headers, and request limits
+- Automated backend and frontend testing
+- CI/CD pipeline that tests changes before deployment
+- Frontend deployed on Vercel and backend deployed on Render
+
+---
+
 ### 📊 GitHub Stats
 
 <p align="center">
