@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.webp" width="100%" alt="Himanshu Yadav, full-stack engineer. I build and ship web products for real businesses." />
+  <img src="assets/banner.webp" width="100%" alt="Himanshu Yadav, Full-Stack Engineer. I build and ship web products for real businesses." />
 </p>
 
 <p align="center">
