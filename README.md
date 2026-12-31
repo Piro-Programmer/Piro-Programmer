@@ -1,11 +1,12 @@
 <p align="center">
-  <img src="assets/banner.webp" width="100%" alt="Himanshu Yadav, Full-Stack Engineer. I build and ship web products for real businesses." />
+  <img src="assets/banner.webp" width="100%" alt="Himanshu Yadav: Full-Stack Engineer, Software Engineer, SDE, Software Developer. I build and ship web products for real businesses." />
 </p>
 
 <p align="center">
   <a href="mailto:himanshu.work.2325@gmail.com"><img src="https://img.shields.io/badge/Email_me-10243A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me"/></a>
   <a href="https://www.linkedin.com/in/himanshuyadavwork/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
   <a href="https://ai-powered-interview-platform-hywork.vercel.app/"><img src="https://img.shields.io/badge/Try_AI_Interview_Lab-FFE14A?style=for-the-badge" alt="Try AI Interview Lab"/></a>
+  <img src="https://komarev.com/ghpvc/?username=Piro-Programmer&style=for-the-badge&color=0e75b6" alt="Profile views"/>
 </p>
 
 <p align="center">
