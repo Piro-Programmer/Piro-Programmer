@@ -62,7 +62,7 @@
 
 ### Linoleum House
 
-<a href="https://www.linoleumhouse.com/"><img align="right" height="26" src="assets/live-store.svg" alt="Live store: linoleumhouse.com"/></a>**Sole developer · 38 merged pull requests**
+<a href="https://www.linoleumhouse.com/"><img align="right" height="22" src="assets/live-store.svg" alt="Live store: linoleumhouse.com"/></a>**Sole developer · 38 merged pull requests**
 
 Customers browse, confirm their mobile number with an SMS code, and place an order that the shop finalises by phone. Staff run products, collections and orders from the admin panel.
 
@@ -79,7 +79,7 @@ Customers browse, confirm their mobile number with an SMS code, and place an ord
 
 ### Metplast
 
-<a href="https://metplasts.com/"><img align="right" height="26" src="assets/live-site.svg" alt="Live site: metplasts.com"/></a>**Built end to end · 68 merged pull requests**
+<a href="https://metplasts.com/"><img align="right" height="22" src="assets/live-site.svg" alt="Live site: metplasts.com"/></a>**Built end to end · 68 merged pull requests**
 
 Contractors and dealers fill an order book and send a quote request. The Metplast team agrees prices and moves each order through to delivery.
 
@@ -96,7 +96,7 @@ Contractors and dealers fill an order book and send a quote request. The Metplas
 
 ### AI Interview Lab
 
-<a href="https://ai-powered-interview-platform-hywork.vercel.app/"><img align="right" height="26" src="assets/live-app.svg" alt="Live app: AI Interview Lab"/></a><a href="https://github.com/Piro-Programmer/AI_POWERED_INTERVIEW_PLATFORM"><img align="right" height="26" src="assets/source-code.svg" alt="Source code on GitHub"/></a>**Solo project · 40 merged pull requests** · <a href="https://github.com/Piro-Programmer/AI_POWERED_INTERVIEW_PLATFORM/actions/workflows/ci-cd.yml"><img align="absmiddle" src="https://github.com/Piro-Programmer/AI_POWERED_INTERVIEW_PLATFORM/actions/workflows/ci-cd.yml/badge.svg" alt="CI/CD status"/></a>
+<a href="https://ai-powered-interview-platform-hywork.vercel.app/"><img align="right" height="22" src="assets/live-app.svg" alt="Live app: AI Interview Lab"/></a><a href="https://github.com/Piro-Programmer/AI_POWERED_INTERVIEW_PLATFORM"><img align="right" height="22" src="assets/source-code.svg" alt="Source code on GitHub"/></a>**Solo project · 40 merged pull requests** · <a href="https://github.com/Piro-Programmer/AI_POWERED_INTERVIEW_PLATFORM/actions/workflows/ci-cd.yml"><img align="absmiddle" src="https://github.com/Piro-Programmer/AI_POWERED_INTERVIEW_PLATFORM/actions/workflows/ci-cd.yml/badge.svg" alt="CI/CD status"/></a>
 
 Paste a job description and get a match score, likely questions, your skill gaps and a five-day plan. Then practise out loud and get scored feedback on every answer.
 
@@ -135,7 +135,7 @@ flowchart LR
 
 ### KAWS
 
-<a href="#kaws-1"><img align="right" height="26" src="assets/pre-launch.svg" alt="Pre-launch"/></a>**Two-developer team · 9 merged pull requests**
+<a href="#kaws-1"><img align="right" height="22" src="assets/pre-launch.svg" alt="Pre-launch"/></a>**Two-developer team · 9 merged pull requests**
 
 I joined my teammate's Next.js build and delivered these parts of the site:
 
